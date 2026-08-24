@@ -1,0 +1,212 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+   
+  }
+  
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  /* Card */
+  .auth-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+  }
+  
+  /* Tabs */
+  .tabs {
+    display: flex;
+    margin-bottom: 25px;
+  }
+  
+  .tab {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: rgba(255,255,255,0.7);
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    transition: 0.3s;
+  }
+  
+  .tab.active {
+    color: #fff;
+  }
+  
+  .tab.active::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 25%;
+    width: 50%;
+    height: 3px;
+    background: #00e676;
+    border-radius: 3px;
+  }
+  
+  /* Forms */
+  .form {
+    display: none;
+    flex-direction: column;
+    animation: fade 0.3s ease;
+  }
+  
+  .active-form {
+    display: flex;
+  }
+  
+  @keyframes fade {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Inputs */
+  .input-group {
+    position: relative;
+    margin-bottom: 18px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255,255,255,0.9);
+  }
+  
+  .input-group label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 14px;
+    pointer-events: none;
+    transition: 0.3s;
+  }
+  
+  .input-group input:focus + label,
+  .input-group input:not(:placeholder-shown) + label {
+    top: -8px;
+    left: 12px;
+    font-size: 11px;
+    background: rgba(255,255,255,0.6);
+    padding: 0 4px;
+    border-radius: 4px;
+    color: #00e676;
+  }
+  
+  /* Button */
+  button[type="submit"] {
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #111;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button[type="submit"]:hover {
+    background: #00e676;
+    color: #111;
+    transform: translateY(-2px);
+  }
+  
+  /* Footer */
+  footer {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111827;
+    color: #9ca3af;
+    font-size: 14px;
+  }
+  .tacbox {
+    display:block;
+    padding: 1em;
+    margin: 2em;
+    border: 3px solid #ddd;
+    background-color: #eee;
+    max-width: 800px;
+  }
+  
+  input {
+    height: 2em;
+    width: 2em;
+    vertical-align: middle;
+  }
+  
+  body {
+    font-family: "Open Sans", sans-serif;
+  }
+  
+  form {
+    max-width: 300px;
+  }
+  
+  input {
+    -webkit-appearance: none;
+       -moz-appearance: none;
+            appearance: none;
+    border: 1px solid #ccc;
+    border-radius: .1875rem;
+    box-sizing: border-box;
+    display: block;
+    font-size: .875rem;
+    margin-bottom: 1rem;
+    padding: .275rem;
+    width: 100%;
+  }
+  
+  input[type="checkbox"] {
+    -webkit-appearance: checkbox;
+       -moz-appearance: checkbox;
+            appearance: checkbox;
+    display: inline-block;
+    width: auto;
+  }
+  
+  input[type="password"] {
+    margin-bottom: .5rem;
+  }
+  
+  input[type="submit"] {
+    background-color: #015294;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    padding: .5rem 1rem;
+  }
+  
+  label {
+    color: #666;
+    font-size: .875rem;
+  }
+ 
